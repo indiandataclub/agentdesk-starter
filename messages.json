@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MSG-001",
+    "sender": "Priya",
+    "channel": "email",
+    "received_at": "2026-12-18T09:10:00+05:30",
+    "subject": "Bluepeak demo moved",
+    "text": "Hi, Bluepeak Retail asked to move the demo to Tuesday 22 Dec at 3 PM. Can you confirm with them today?"
+  },
+  {
+    "id": "MSG-002",
+    "sender": "Rahul",
+    "channel": "chat",
+    "received_at": "2026-12-18T09:42:00+05:30",
+    "subject": "",
+    "text": "The sales dashboard is showing zero for yesterday. Can someone check the nightly load? Clients can see it."
+  },
+  {
+    "id": "MSG-003",
+    "sender": "Sneha",
+    "channel": "email",
+    "received_at": "2026-12-18T10:05:00+05:30",
+    "subject": "Weekly status",
+    "text": "Sharing the weekly status: API work is on track, testing starts Monday, no blockers."
+  },
+  {
+    "id": "MSG-004",
+    "sender": "Arjun",
+    "channel": "chat",
+    "received_at": "2026-12-18T10:30:00+05:30",
+    "subject": "",
+    "text": "Can you review my pull request for the login fix before end of day?"
+  },
+  {
+    "id": "MSG-005",
+    "sender": "Meera",
+    "channel": "email",
+    "received_at": "2026-12-18T11:00:00+05:30",
+    "subject": "Invoice for Bluepeak",
+    "text": "Bluepeak says invoice INV-1042 has the wrong billing address. Please send a corrected copy by 23 Dec."
+  },
+  {
+    "id": "MSG-006",
+    "sender": "Priya",
+    "channel": "chat",
+    "received_at": "2026-12-18T11:20:00+05:30",
+    "subject": "",
+    "text": "Lunch is on the team Friday. No action needed."
+  },
+  {
+    "id": "MSG-007",
+    "sender": "Vikram",
+    "channel": "email",
+    "received_at": "2026-12-18T12:15:00+05:30",
+    "subject": "Access request",
+    "text": "I joined the data team this week. Could I get read access to the sales database?"
+  },
+  {
+    "id": "MSG-008",
+    "sender": "Sneha",
+    "channel": "chat",
+    "received_at": "2026-12-18T14:00:00+05:30",
+    "subject": "",
+    "text": "Sync moved to 11 AM on Monday. Please update your calendar."
+  },
+  {
+    "id": "MSG-009",
+    "sender": "Kiran (Bluepeak)",
+    "channel": "email",
+    "received_at": "2026-12-18T15:25:00+05:30",
+    "subject": "Export is failing",
+    "text": "Our CSV export has failed three times since this morning. We need the report for a board meeting on Monday."
+  },
+  {
+    "id": "MSG-010",
+    "sender": "Rahul",
+    "channel": "chat",
+    "received_at": "2026-12-18T16:10:00+05:30",
+    "subject": "",
+    "text": "FYI the load job is fixed and the dashboard is correct again."
+  },
+  {
+    "id": "MSG-011",
+    "sender": "Meera",
+    "channel": "email",
+    "received_at": "2026-12-18T16:45:00+05:30",
+    "subject": "Leave on 24 Dec",
+    "text": "I will be on leave on 24 Dec. Arjun will cover support."
+  },
+  {
+    "id": "MSG-012",
+    "sender": "Arjun",
+    "channel": "chat",
+    "received_at": "2026-12-18T17:05:00+05:30",
+    "subject": "",
+    "text": "Can we pick a date for the January planning meeting?"
+  },
+  {
+    "id": "MSG-013",
+    "sender": "Vikram",
+    "channel": "chat",
+    "received_at": "2026-12-21T09:00:00+05:30",
+    "subject": "",
+    "text": "The new laptop has not arrived yet. Who should I contact?"
+  },
+  {
+    "id": "MSG-014",
+    "sender": "Priya",
+    "channel": "email",
+    "received_at": "2026-12-21T09:20:00+05:30",
+    "subject": "Proposal draft",
+    "text": "Please draft the proposal for Bluepeak's phase 2 and share it by 28 Dec."
+  },
+  {
+    "id": "MSG-015",
+    "sender": "Sneha",
+    "channel": "email",
+    "received_at": "2026-12-21T09:50:00+05:30",
+    "subject": "Test results",
+    "text": "All 48 test cases passed on the staging build. Ready for release review."
+  },
+  {
+    "id": "MSG-016",
+    "sender": "Kiran (Bluepeak)",
+    "channel": "email",
+    "received_at": "2026-12-21T10:10:00+05:30",
+    "subject": "Thank you",
+    "text": "The export works now. Thanks for the quick help."
+  },
+  {
+    "id": "MSG-017",
+    "sender": "Rahul",
+    "channel": "chat",
+    "received_at": "2026-12-21T10:35:00+05:30",
+    "subject": "",
+    "text": "Disk on the reporting server is 92% full. It could stop tonight's jobs."
+  },
+  {
+    "id": "MSG-018",
+    "sender": "Meera",
+    "channel": "email",
+    "received_at": "2026-12-21T11:00:00+05:30",
+    "subject": "Expense claims",
+    "text": "Reminder: submit December expense claims by 31 Dec."
+  },
+  {
+    "id": "MSG-019",
+    "sender": "Arjun",
+    "channel": "email",
+    "received_at": "2026-12-21T11:30:00+05:30",
+    "subject": "Release plan",
+    "text": "Proposing we release on Tuesday 29 Dec. Reply if you see any risk."
+  },
+  {
+    "id": "MSG-020",
+    "sender": "Vikram",
+    "channel": "chat",
+    "received_at": "2026-12-21T12:00:00+05:30",
+    "subject": "",
+    "text": "Can you share last week's meeting notes?"
+  }
+]

@@ -1,0 +1,5 @@
+Release planning, Fri 18 Dec 2026
+Present: Arjun, Sneha, Rahul
+- Release proposed for 29 Dec, pending a release review on 28 Dec.
+- No releases on Fridays or public holidays.
+- Arjun covers support on 24 Dec.

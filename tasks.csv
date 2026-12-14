@@ -1,0 +1,16 @@
+id,title,due_date,owner,status,priority
+TASK-001,Confirm new demo time with Bluepeak,2026-12-18,you,open,high
+TASK-002,Send Bluepeak the corrected invoice INV-1042,2026-12-23,Meera,open,high
+TASK-003,Follow up with Bluepeak on export failures,2026-12-18,you,open,high
+TASK-004,Draft Bluepeak phase 2 proposal,2026-12-28,you,open,medium
+TASK-005,Share Bluepeak onboarding checklist,2026-12-15,you,open,medium
+TASK-006,Review login fix pull request,2026-12-18,you,open,medium
+TASK-007,Give Vikram read access to sales database,2026-12-22,Rahul,open,medium
+TASK-008,Free disk space on reporting server,2026-12-21,Rahul,open,high
+TASK-009,Book January planning meeting,2026-12-30,Arjun,open,low
+TASK-010,Submit December expense claims,2026-12-31,you,open,low
+TASK-011,Prepare release review,2026-12-28,Sneha,open,medium
+TASK-012,Order laptop for Vikram,2026-12-16,Meera,done,medium
+TASK-013,Update support rota for 24 Dec,2026-12-22,Arjun,open,medium
+TASK-014,Write weekly status report,2026-12-24,you,open,low
+TASK-015,Fix nightly sales load,2026-12-18,Rahul,done,high
